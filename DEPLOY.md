@@ -198,7 +198,7 @@ myaccount.google.com/apppasswords and use `SMTP_HOST=smtp.gmail.com`,
 `SMTP_USERNAME` and the address in `EMAIL_FROM` = that Gmail address,
 `SMTP_PASSWORD` = the app password without spaces.
 
-How reminders behave (details in `claude.md` and `TASKS.md` decisions 20-25):
+How reminders behave (details in `docs/SPEC.md` and `TASKS.md` decisions 20-25):
 
 - Sent at each person's chosen hour, by default 3 days before and on the
   due date; one overdue email the morning after if it's still unpaid

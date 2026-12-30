@@ -488,8 +488,21 @@ button.add-to-list {
 
 .editor {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  /* minmax(0, …): plain 1fr won't shrink below an input's built-in width, which
+     pushed the form off the side of phone screens. */
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.6rem;
+}
+
+.editor label:not(.check) > :is(input, select, textarea) {
+  width: 100%;
+}
+
+/* iOS gives date inputs a fixed native width unless their appearance is reset. */
+.editor input[type="date"] {
+  -webkit-appearance: none;
+  appearance: none;
+  min-height: 2.75rem;
 }
 
 .editor label {
@@ -542,6 +555,7 @@ button.add-to-list {
   display: flex;
   gap: 0.5rem;
   flex: 1;
+  min-width: 0;
 }
 
 .inline-form input {
@@ -620,6 +634,7 @@ fieldset {
   border-radius: 8px;
   padding: 0.5rem 0.75rem 0.75rem;
   margin: 0;
+  min-width: 0;
   display: flex;
   flex-wrap: wrap;
   align-items: center;

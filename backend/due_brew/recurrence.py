@@ -1,6 +1,6 @@
 """When is a bill due? Pure date arithmetic, no database.
 
-Rules (claude.md, Data model):
+Rules (docs/SPEC.md, Data model):
 - monthly:   every month on due_day
 - quarterly: every third month on due_day, counting from start_date's month
 - yearly:    every year on due_month / due_day

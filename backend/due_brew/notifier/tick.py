@@ -1,4 +1,4 @@
-"""One notifier tick, in the order claude.md lays out:
+"""One notifier tick, in the order docs/SPEC.md lays out:
 
 1. generate occurrences   2. find due reminders   3. claim
 4. send                   5. record (inside deliver)

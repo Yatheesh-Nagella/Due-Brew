@@ -1,6 +1,6 @@
 # TASKS
 
-The working tracker for Due and Brew. `claude.md` is the spec; this file is
+The working tracker for Due and Brew. `docs/SPEC.md` is the spec; this file is
 where we are against it. Claude updates it as work lands, and you can add to
 it anytime (drop a line under **Inbox** and it gets picked up).
 

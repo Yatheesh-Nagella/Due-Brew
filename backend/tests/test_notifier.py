@@ -1,6 +1,6 @@
 """The notifier end to end against real Postgres: NOW_OVERRIDE + FakeSender.
 
-Covers everything claude.md asks the notifier tests to prove.
+Covers everything docs/SPEC.md asks the notifier tests to prove.
 """
 
 import threading

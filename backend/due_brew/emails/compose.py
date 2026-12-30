@@ -1,4 +1,4 @@
-"""Turn bills into emails: subjects (per claude.md) and Jinja2 text + HTML bodies.
+"""Turn bills into emails: subjects (per docs/SPEC.md) and Jinja2 text + HTML bodies.
 
 [due-brew] Rent due in 3 days ($1,200 on Nov 1)
 [due-brew] (late) Rent due tomorrow (amount not set, Nov 1)

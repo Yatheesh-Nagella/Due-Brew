@@ -5,7 +5,7 @@ a shared grocery/inventory list plus house-bill tracking with email
 reminders. Runs on a Raspberry Pi 5 in Docker, reachable only over Tailscale
 at `/due-brew`.
 
-- **Spec**: [`claude.md`](claude.md)
+- **Spec**: [`docs/SPEC.md`](docs/SPEC.md)
 - **Progress, tests, decisions**: [`TASKS.md`](TASKS.md)
 - **First-time Pi setup**: [`DEPLOY.md`](DEPLOY.md)
 
